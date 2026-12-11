@@ -1,0 +1,10 @@
+{
+  "name": "epicenter",
+  "version": "0.1.0",
+  "description": "Stay on the one thing. Skills that keep your AI agent on the epicenter of what you are building instead of adding everything it can.",
+  "author": { "name": "Kibru" },
+  "homepage": "https://kakia.dev/epicenter",
+  "repository": "https://github.com/kakiadev/epicenter",
+  "license": "MIT",
+  "keywords": ["focus", "scope", "mvp", "rework", "skills", "agents"]
+}

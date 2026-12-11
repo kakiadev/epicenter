@@ -1,0 +1,17 @@
+{
+  "name": "epicenter",
+  "owner": {
+    "name": "Kakia",
+    "url": "https://kakia.dev"
+  },
+  "metadata": {
+    "description": "Epicenter: skills that keep AI agents on the one thing you are building."
+  },
+  "plugins": [
+    {
+      "name": "epicenter",
+      "source": "./",
+      "description": "Stay on the one thing. Skills that keep your AI agent on the epicenter of what you are building instead of adding everything it can."
+    }
+  ]
+}
