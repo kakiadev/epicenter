@@ -89,6 +89,10 @@ For always-on rules, copy [`AGENTS.md`](AGENTS.md) into your project root (or pa
 
 ## Contributing
 
+**We only accept LLM-generated changes.** We do not accept human-written code, including tests.
+See the [contribution guide](CONTRIBUTING.md) for the required authorship declaration and PR
+checklist.
+
 Issues and pull requests are welcome. In keeping with the idea, the bar for new skills is high:
 fewer, sharper skills beat a long list. A good contribution usually makes an existing skill shorter
 or clearer.
